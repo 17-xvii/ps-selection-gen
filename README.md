@@ -5,7 +5,7 @@
 
 > 状态：主链路已在 Photoshop 2026 上真机跑通——面板加载、读选区、抓像素、调接口生成、
 > 结果缩放贴回新图层都正常；纯逻辑部分有自动化测试（150 项 + 14 项清单自检）。
-> 演示录屏：<https://github.com/arr1chino/ps-selection-gen/releases/download/v0.2.0/demo.mp4>
+> 演示录屏：<https://github.com/17-xvii/ps-selection-gen/releases/download/v0.2.0/demo.mp4>
 > 逐项验证结果（含没跑通的那一项）见文末「真机验证结果」。
 
 ## 来源说明
@@ -45,7 +45,7 @@
 ![实机：结果贴回](docs/screenshots/real-result-pasted.png)
 
 从框选到贴回的完整录屏（84 秒，4.8 MB）：
-<https://github.com/arr1chino/ps-selection-gen/releases/download/v0.2.0/demo.mp4>
+<https://github.com/17-xvii/ps-selection-gen/releases/download/v0.2.0/demo.mp4>
 
 重录（带讲解）或给现有录屏加字幕时，照着 [docs/录屏解说稿.md](docs/录屏解说稿.md) 念就行。
 
@@ -112,7 +112,7 @@ node test/test-manifest.js
 
 | 项 | 说明 |
 | --- | --- |
-| 插件版本 | `0.2.1`（写在 `manifest.json` 的 `version`；每次改动都记在 `CHANGELOG.md`，标签见 [tags](https://github.com/arr1chino/ps-selection-gen/tags)） |
+| 插件版本 | `0.2.1`（写在 `manifest.json` 的 `version`；每次改动都记在 `CHANGELOG.md`，标签见 [tags](https://github.com/17-xvii/ps-selection-gen/tags)） |
 | 宿主要求 | Photoshop `24.2.0` 以上（清单里写的就是这个下限），实测环境是 Photoshop 2026 / Windows |
 | 面板类型 | UXP 原生面板（`manifestVersion: 5`），不是老的 CEP 扩展，所以不需要 Creative Cloud 或 UXP Developer Tool |
 | 第三方依赖 | 没有。没有 `package.json`、没有构建步骤，只用到宿主自带的 `fetch` / `require` / `imaging` / `batchPlay` |
